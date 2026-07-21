@@ -61,3 +61,49 @@ if Exammarks >= 50:
 else:
     print("ohh you got less ten 50 mark so you not got a scholarship")
 
+#5.creare a menu-driven restaurant ordering system  using nested if.
+
+choice = int(input("welcome to the restorent 1.Pizza Menu 2.Burger Menu 3.Drinks Menu"))
+
+if choice == 1:
+    print("\n pizaa menu")
+    print("1.margrita - $20")
+    print("2/ Farmhouse - $30")
+
+    pizaa = int(input("Chose your pizaa:(1 or 2)"))
+
+    if pizaa == 1:
+        print("you order a margrita Pizaa...")
+        print("price = $20")
+    elif pizaa == 2:
+        print("You order a Farhouse Pizaa...")
+    else:
+        print("invalide pizaa choice")
+elif choice == 2:
+    print("\n Burgar menu")
+    print("1.vage burgar")
+    print("2.Non-vage burgar")
+
+    burgar_choice = int(input("Chose your burgar..(1 or 2)"))
+
+    if burgar_choice  == 1:
+        print("you order a vage burgar...")
+        print("price = $20")
+    elif burgar_choice == 2:
+        print("You order a None-vage burgar...")
+    else:
+        print("invalide burgar choice")
+elif choice == 3:
+    print("\n Drinks Menu")
+
+    Drinks = input("you add cock ? y/n")
+
+    if Drinks  == 1:
+        print("you order a cock...")
+        print("price = $20")
+    else:
+        print("oky thank for suporting")
+else:
+    print("Enter a valide number ")
+    
+    
